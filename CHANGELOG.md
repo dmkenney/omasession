@@ -4,6 +4,12 @@ User-visible changes to OmaSession are recorded here. Marketplace verification
 is a separate process tied to the exact repository commit in its verification
 request.
 
+## Unreleased
+
+- `omasession delete <name>` removes a named session or a history entry, and
+  the panel's Saved tab has a Delete button (click twice to confirm). `last`
+  cannot be deleted.
+
 ## 0.6.6 (2026-12-13)
 
 - Omarchy's floating menu terminals are skipped on save and restore, including in older snapshots. An update or installer left open at shutdown no longer runs again during session restore. Thanks to [Pier Carlo Cadoppi](https://github.com/cad0p) for the report. [Issue #22](https://github.com/brenoperucchi/omasession/issues/22) · [PR #23](https://github.com/brenoperucchi/omasession/pull/23)
